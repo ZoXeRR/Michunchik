@@ -1,0 +1,6 @@
+faster-whisper>=1.1.0
+sounddevice>=0.5.0
+numpy>=1.26.0
+APScheduler>=3.10.0,<4.0.0
+vosk    
+dateparser
