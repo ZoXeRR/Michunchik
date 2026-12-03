@@ -1,4 +1,1 @@
-Миша я твой рот ебал.
-Короче этот чувак это Михунчик. Пока он очень нищий и умеет только открывать приложения и показывать время. И то, чтобы добавить свои приложухи надо их вписывать в JSON файл.
-Он еще короче умеет любые сайты открывать.
-Миша я твой рот ебал.
+This is Michunchik (or Mishgan). It is your voice assistant. He can open sites, web browser, remind you something and more and more.
