@@ -1,10 +1,6 @@
-from core.assistant import Assistant
-
-
-def main() -> None:
-    assistant = Assistant()
-    assistant.run()
+from core.wake_word import WakeWordListener
 
 
 if __name__ == "__main__":
-    main()
+    listener = WakeWordListener()
+    listener.run_forever()

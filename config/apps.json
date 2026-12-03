@@ -1,17 +1,51 @@
 {
-  "windows": {
-    "калькулятор": ["calc.exe"],
-    "блокнот": ["notepad.exe"],
-    "paint": ["mspaint.exe"]
-    
-  },
-  "darwin": {
-    "калькулятор": ["open", "-a", "Calculator"],
-    "заметки": ["open", "-a", "Notes"],
-    "календарь": ["open", "-a", "Calendar"]
-  },
-  "linux": {
-    "калькулятор": ["gnome-calculator"],
-    "текстовый редактор": ["gedit"]
-  }
+    "windows": {
+        "калькулятор": [
+            "calc.exe"
+        ],
+        "блокнот": [
+            "notepad.exe"
+        ],
+        "paint": [
+            "mspaint.exe"
+        ],
+        "браузер": [
+            "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+        ],
+        "steam": [
+            "C:\\Program Files (x86)\\Steam\\steam.exe"
+        ],
+        "яндекс.музыка": [
+            "C:\\Users\\Иван\\AppData\\Local\\Programs\\YandexMusic\\Яндекс Музыка.exe"
+        ],
+        "hub": [
+            "C:\\Program Files\\FlyFrogLLC\\Happ\\Happ.exe"
+        ],
+        "virtualdj": [
+            "C:\\Program Files\\VirtualDJ\\virtualdj.exe"
+        ],
+        "virtual dj": [
+            "C:\\Program Files\\VirtualDJ\\virtualdj.exe"
+        ]
+    },
+    "darwin": {
+        "калькулятор": [
+            "open",
+            "-a",
+            "Calculator"
+        ],
+        "заметки": [
+            "open",
+            "-a",
+            "Notes"
+        ]
+    },
+    "linux": {
+        "калькулятор": [
+            "gnome-calculator"
+        ],
+        "текстовый редактор": [
+            "gedit"
+        ]
+    }
 }
